@@ -53,22 +53,46 @@ If a summoner name was specified and the target player is not registered, an ema
 
 ### Rules
 
-When dueling someone, the creator specifies a set of gameplay rules. Those rules can be combined with each others to create duel rules. Each rule can be set as `required` or `forbidden` and for `both` or `each` players. Rules can also be randomized by the app.
+The creator specifies a set of rules that decide how a duel is won.
+Those rules can be combined with each others with `and`/`or` relations.
+
+Each rule can be:
+
+- set as `towin` (necessary to win) or `tolose` (eliminatory)
+- set for **both** or **each** player
+- randomized by the app
 
 Here are all available rules:
 
-- Number of kill/death
-- Number of cs
-- Number of turrets
-- List of items
-- Time
-- Damages type: `ad`, `ap`, `mixed`
-- Roles: `top`, `mid`, `jungle`, `adc`, `support`
-- List of champions
+Rule        | Type     | Values
+------------|----------|----------
+Kill/death  | `number` | `0-10`
+CS          | `number` | `0-300`
+Turret      | `number` | `0-4`
+
+### Restrictions
+
+Restrictions can also be specified in order to add complexity to the duel.
+Those restrictions can be combined with each others with `and`/`or` relations.
+
+Each restriction can be:
+- set as `required` or `forbidden`
+- set for **both** or **each** player
+- randomized by the app
+
+Here are all available restrictions:
+
+Restriction | Type     | Values
+------------|----------|----------
+Item        | `list`   | `enum`
+Time        | `number` | `0-1800`
+Damage      | `enum`   | `ad | ap | mixed`
+Role        | `enum`   | `top | mid | jungle | adc | support`
+Champion    | `list`   | `enum`
 
 ### Modes
 
-To ease the creation of duels, presets of rules already exist, they are called modes. The player can also create and share custom modes.
+To ease the creation of duels, presets of rules/restrictions already exist, they are called modes. The player can also create and share custom modes.
 
 Here are all default modes:
 
