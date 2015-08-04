@@ -1,16 +1,13 @@
-# Specifications
-
 **go1v1.me** is about dueling someone who dare facing you!
 Choose the rules, play the match, and see the results.
 
 ## Features
 
-- Registration
-- Duel someone
-- Profile
-- Duels history
-- Pending duels
-- Accept a duel
+- [Registration](#registration)
+- [Duel someone](#duel-someone)
+- [Profile](#profile)
+- [Duels history](#duels-history)
+- [Pending duels](#pending-duels)
 
 ## Registration
 
