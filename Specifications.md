@@ -1,0 +1,126 @@
+# Specifications
+
+**go1v1.me** is about dueling someone who dare facing you!
+Choose the rules, play the match, and see the results.
+
+## Features
+
+- Registration
+- Duel someone
+- Profile
+- Duels history
+- Pending duels
+- Accept a duel
+
+## Registration
+
+This is a 2 steps registration.
+First the player signs up on **go1v1.me**, then he has to bind his summoner name with his account. This step also serves as account validation.
+
+### Sign up
+
+This classic step asks the player to provide a desired `login` and `password`. The `login` must be a valid email. There is no restrictions on the `password`.
+
+### Summoner binding
+
+In order to fetch data and ensure basic authentication, the player needs to provide his summoner's name and proves that he owns it.
+
+The process is as follows:
+
+- The player opens **LoL**.
+- He creates or renames one of his rune pages to a generated token. This token has a 1 hour TTL.
+- He specifies his summoner's name in the app.
+- He starts the binding process.
+
+The backend will fetch rune pages for the specified summoner and check that one exists with the name being set to the token.
+
+Once the process is completed the player is redirected to his [profile page].
+
+## Duel someone
+
+The creator of a duel specifies either a summoner name or an email of the target player and [match rules]. Multiple use cases can happen, here is a matrix illustrating them:
+
+              | Registered        | Not registered
+ ------------ | ----------------- | --------------
+Summoner name | Duel notification | Ask for an email instead
+Email         | Duel notification | Duel email
+
+A **duel notification** sends a [Web notifications], a *duel email* and adds an entry to both players [pending duels] section.
+
+A **duel email** regroups all informations about the duel with call to actions to accept or deny it. If the target player is not registered, the player will be first redirected to a [sign up] form.
+
+If a summoner name was specified and the target player is not registered, an email will be asked instead.
+
+### Rules
+
+When dueling someone, the creator specifies a set of gameplay rules. Those rules can be combined with each others to create duel rules. Each rule can be set as `required` or `forbidden` and for `both` or `each` players. Rules can also be randomized by the app.
+
+Here are all available rules:
+
+- Number of kill/death
+- Number of cs
+- Number of turrets
+- List of items
+- Time
+- Damages type: `ad`, `ap`, `mixed`
+- Roles: `top`, `mid`, `jungle`, `adc`, `support`
+- List of champions
+
+### Modes
+
+To ease the creation of duels, presets of rules already exist, they are called modes. The player can also create and share custom modes.
+
+Here are all default modes:
+
+TODO: complete this list.
+
+- Classic: **3 kills** or **100 cs** or **1 turret**
+- First blood: **1 kill**
+- Time for a true display of skill: **1 kill**, **no health/mana potions**
+- Metal is harder than flesh: **classic**, **ad damages type**
+- No zonhyas
+- No ignite
+- No flash
+- Random
+
+## Profile
+
+It displays account informations, the 10 last duels completed and the 5 last pending duels.
+
+Account information can be in place edited.
+
+At the bottom of both lists there is a **view more** button that redirect to each list detail page. If lists are empty, a big call to action button is present to invite to duel someone.
+
+## Duels history
+
+It displays an infinite list of past duels, each duel being briefly summarized. When the user clicks on a duel, details are shown.
+
+### Duel summary
+
+It displays the basic informations of a duel:
+
+- Status: **won** or **lost**
+- Versus with both hereoes visuals
+- Relative date of resolution
+- Duel mode
+- Relevent score (see details below)
+
+#### Relevent score
+
+The releent score will display the score related to the rule that ended the duel.
+For example, if **3 kills/deaths** was set, and one of the players has killed 3 times, the score will display the number of kill death of each player. If **1 turret** was set, the score will display the number of turrets destroyed.
+
+In case there are multiple rules defined, the decisive one will be displayed. For example if **3 kills/deaths** or **1 turret** destroyed were set and one of the player destroyed a turret and then killed 3 times, the score will display the number of turret destroyed.
+
+### Details
+
+It will display more informations about a duel: **all rules score** and **stuff**.
+Active rules score will be visually emphasized, the decisive one will be the most emphasized.
+
+## Pending duels
+
+It displays an infinite list of duels that the player created/received and that are not resolved yet.
+
+### Accept a duel
+
+TODO
