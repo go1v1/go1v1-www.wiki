@@ -77,6 +77,7 @@ Field             | Type
 ------------------|-------------
 **id**            | `string`
 **name**          | `string`
+**values**        | `array`
 
 ### Role
 
@@ -91,4 +92,4 @@ Field             | Type
 ------------------|-------------
 **id**            | `string`
 **name**          | `string`
-**range**         | `array`
+**values**        | `array`
