@@ -98,6 +98,7 @@ TODO: complete this list.
 - Classic: **3 kills** or **100 cs** or **1 turret**
 - First blood: **1 kill**
 - Time for a true display of skill: **1 kill**, **no health/mana potions**
+- Your skills are inferior!: **3 kills for creator**, **1 kill for target**.
 - Metal is harder than flesh: **classic**, **ad damages type**
 - No zonhyas
 - No ignite
