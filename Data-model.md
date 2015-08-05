@@ -91,3 +91,4 @@ Field             | Type
 ------------------|-------------
 **id**            | `number`
 **name**          | `string`
+**range**         | `array`
