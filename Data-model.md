@@ -66,7 +66,7 @@ Field             | Type
 
 Field             | Type
 ------------------|-------------
-**id**            | `number`
+**id**            | `string`
 **name**          | `string`
 **rules**         | `Rule[]`
 **restrictions**  | `Restriction[]`
@@ -75,20 +75,20 @@ Field             | Type
 
 Field             | Type
 ------------------|-------------
-**id**            | `number`
+**id**            | `string`
 **name**          | `string`
 
 ### Role
 
 Field             | Type
 ------------------|-------------
-**id**            | `number`
+**id**            | `string`
 **name**          | `string`
 
 ### Rule
 
 Field             | Type
 ------------------|-------------
-**id**            | `number`
+**id**            | `string`
 **name**          | `string`
 **range**         | `array`
