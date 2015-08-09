@@ -52,7 +52,7 @@ Field             | Type
 ------------------|-------------
 **id**            | `number`
 **name**          | `string`
-**visual**        | `string`
+**icon**          | `string`
 
 ### Item
 
@@ -60,7 +60,7 @@ Field             | Type
 ------------------|-------------
 **id**            | `number`
 **name**          | `string`
-**visual**        | `string`
+**icon**          | `string`
 
 ### Mode
 
