@@ -18,20 +18,22 @@ First the player signs up on **go1v1.me**, then he has to bind his summoner name
 
 This classic step asks the player to provide a desired `login` and `password`. The `login` must be a valid email. There is no restrictions on the `password`.
 
-### Summoner binding
+### Pairing
 
-In order to fetch data and ensure basic authentication, the player needs to provide his summoner's name and proves that he owns it.
+In order to fetch data from Riot and ensure basic authentication, the player needs to provide his summoner name and proves that he owns it.
 
 The process is as follows:
 
 - The player opens **LoL**.
-- He creates or renames one of his rune pages to a generated token. This token has a 1 hour TTL.
-- He specifies his summoner's name in the app.
+- He creates or renames one of his rune pages to a generated token. This token has a short life time.
+- He specifies his summoner name in the app.
 - He starts the binding process.
 
 The backend will fetch rune pages for the specified summoner and check that one exists with the name being set to the token.
 
 Once the process is completed the player is redirected to his [profile page].
+
+For more details, see [Pairing Flow](../Pairing Flow).
 
 ## Duel someone
 
