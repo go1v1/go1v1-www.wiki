@@ -33,8 +33,6 @@ The backend will fetch rune pages for the specified summoner and check that one 
 
 Once the process is completed the player is redirected to his [profile page].
 
-For more details, see [Pairing Flow](../Pairing Flow).
-
 ## Duel someone
 
 The creator of a duel specifies either a summoner name or an email of the target player and [match rules]. Multiple use cases can happen, here is a matrix illustrating them:
