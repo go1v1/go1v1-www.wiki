@@ -1,7 +1,7 @@
 Pairing ensures a given **Go 1v1** user owns a given **LoL** account.
 To do so, it needs to authenticate the user on both platforms, using a token.
 
-To simplify development token generation and validation is done using **Firebase** anonymous authentication system.
+To simplify development, token generation and validation is done using **Firebase** authentication systems.
 The process is as follows:
 
 - The **app** uses [anonymous authentication] to generate a token.
